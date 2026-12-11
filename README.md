@@ -1,10 +1,10 @@
 # Hi, I'm Kirti 👋
 
 CS undergrad at **IIIT Jabalpur** ('28). I build full-stack and mobile products that real people use.
-🔭 Currently looking for **Software Engineering internships** (backend · full-stack · Flutter): remote or on-site.
+🌐 **Website:** [neonnexus77.github.io](https://neonnexus77.github.io)
 
-### 🚀 Featured project: [DocWallet](https://docwalletlabs.com)
-A zero-knowledge document wallet. Files are encrypted on-device, so plaintext never touches the server.
+### 🚀 Featured project: DocWallet
+A zero-knowledge document wallet. Files are encrypted on-device, so plaintext never touches the server. (The source is private for security reasons.)
 - **1,000+ active users · 99.9% uptime · zero unauthorized-access incidents**
 - Client-side **AES-256-GCM** encryption with **X25519** key re-wrapping for secure sharing
 - **BullMQ/Redis** workers for push and email notifications (deduplication, retries), 16-language i18n
@@ -25,9 +25,9 @@ A zero-knowledge document wallet. Files are encrypted on-device, so plaintext ne
 **AI/ML:** scikit-learn · Pandas · NumPy · Gemini API
 
 ### 🏆 Highlights
-- 🥇 Winner, "Can You Hack It" Hackathon (100+ teams)
-- 🏅 Top 5, Thrust 3.0 (45+ teams)
+- 🏆 Winner, "Can You Hack It" Hackathon (100+ teams)
 - 💡 500+ DSA problems on LeetCode (rating 1630)
+- 🏓 Table tennis: my team won 3rd place at Inter-IIIT; 2nd place at Enthuse (inter-college)
 
 ### 📫 Reach me
-[LinkedIn](https://linkedin.com/in/kirti-upparwal) · kirtiupparwal11@gmail.com · [Resume](https://drive.google.com/file/d/1gWuNzIxTQZ8-P-LK5RzN50zBj7Cqq8TP/view?usp=sharing)
+[Website](https://neonnexus77.github.io) · [LinkedIn](https://linkedin.com/in/kirti-upparwal) · kirtiupparwal11@gmail.com · [Resume](https://drive.google.com/file/d/1gWuNzIxTQZ8-P-LK5RzN50zBj7Cqq8TP/view?usp=sharing)
